@@ -104,7 +104,7 @@ In this lab **Router3** (the spoke) is configured as a stub with **`eigrp stub c
                                           ip route 192.1.68.0 255.255.255.0 2.1.1.1
 ```
 
-> 📷 Add your screenshot: `![Topology](images/topology.png)`
+![Topology](images/topology.png)
 
 ### 📋 Addressing (from the outputs)
 
@@ -456,6 +456,30 @@ The router **learns all routes but advertises none** — not even its connected 
 | 9 | **EIGRP Stub Routing** ◄── *you are here* |
 
 `EIGRP` · `Stub Routing` · `Hub and Spoke` · `Query Scope` · `SIA` · `Route Filtering` · `Convergence`
+
+---
+
+## 📸 Screenshots
+
+**Stub options help**
+
+![Stub options help](images/01-stub-options-help.png)
+
+**Router3 routing table**
+
+![Router3 routing table](images/02-router3-routing-table.png)
+
+**Router2 before stub**
+
+![Router2 before stub](images/03-router2-before-stub.png)
+
+**Router3 EIGRP stub connected**
+
+![Router3 EIGRP stub connected](images/04-router3-eigrp-stub-connected.png)
+
+**Router2 after stub**
+
+![Router2 after stub](images/05-router2-after-stub.png)
 
 ---
 

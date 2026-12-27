@@ -106,6 +106,8 @@ In this lab **Router3** (the spoke) is configured as a stub with **`eigrp stub c
 
 ![Topology](images/topology.png)
 
+> 📝 The static routes written on the drawing have typing errors. The routes actually configured are `192.1.65.0` to `192.1.68.0` with mask `255.255.255.0`, as Router3's routing table shows.
+
 ### 📋 Addressing (from the outputs)
 
 | Device | Interface | IP Address | Notes |
@@ -264,7 +266,7 @@ D       100.100.150.0 [90/30720] via 1.1.1.1, 00:20:14, FastEthernet0/0
 | 5 | Router2 `show ip route` (after) | Only **connected** routes from Router3 remain |
 | 6 | Topology | Linear 3-router chain with Router3's summary/static configuration |
 
-### 📷 Add These Screenshots to Complete the Lab
+### 🔎 More Checks to Run
 
 ```bash
 show ip eigrp neighbors detail   # on Router2: "Stub Peer Advertising ( CONNECTED ) Routes"
@@ -435,8 +437,7 @@ The router **learns all routes but advertises none** — not even its connected 
  ┃ ┣ 🖼️ 03-router2-before-stub.png
  ┃ ┣ 🖼️ 04-router3-eigrp-stub-connected.png
  ┃ ┗ 🖼️ 05-router2-after-stub.png
- ┗ 📂 lab-file
-   ┗ 📦 EIGRP-Stub (project file)
+ ┗ 📦 _Exports_unetlab_export-20261030-153220.zip (EVE-NG lab)
 ```
 
 ---
@@ -489,7 +490,7 @@ The router **learns all routes but advertises none** — not even its connected 
 CCNA-Certified Network & NOC Engineer
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-maazkhanms-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/maazkhanms)
-[![GitHub](https://img.shields.io/badge/GitHub-maazkhanms-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/maazkhanms)
+[![GitHub](https://img.shields.io/badge/GitHub-Maazkhan7-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Maazkhan7)
 
 ---
 
